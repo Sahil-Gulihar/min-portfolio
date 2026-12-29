@@ -207,6 +207,23 @@ export const DATA = {
       image: "/projects/moonroom.jpg",
       video: "",
     },
+    {
+      title: "Kernel",
+      href: "https://kernel.sahilgulihar.com",
+      dates: "December 2026",
+      active: true,
+      description: `Play Doom, open Windows 1.01, or drop into a real Linux shell, all in a browser tab. Pick from 13 systems and games, press start, and a whole PC boots in front of you with nothing to install. I built the interface on top of v86, an open source PC emulator.`,
+      technologies: ["JavaScript", "WebAssembly", "v86"],
+      links: [
+        {
+          type: "Website",
+          href: "https://kernel.sahilgulihar.com",
+          icon: <Icons.globe className="size-3" />,
+        },
+      ],
+      image: "/projects/kernel.jpg",
+      video: "",
+    },
             {
       title: "Distribution Studio",
       href: "https://distribution.studio",
