@@ -36,6 +36,8 @@ export const ResumeCard = ({
     if (description && !isExpanded) {
       e.preventDefault();
       setIsExpanded(true);
+    } else if (!href) {
+      e.preventDefault();
     }
   };
   

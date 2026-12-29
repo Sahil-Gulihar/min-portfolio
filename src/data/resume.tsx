@@ -116,7 +116,7 @@ export const DATA = {
     {
       company: "Navdyut AI",
       badges: [],
-      href: "https://navdyut.ai",
+      href: "",
       location: "Remote",
       title: "Founding Engineer",
       logoUrl: "https://i.imgur.com/dTSedJ9.png",
@@ -128,7 +128,7 @@ export const DATA = {
     {
       company: "Innfraone Pvt Ltd",
       badges: [],
-      href: "https://innfraone.com",
+      href: "",
       location: "Remote",
       title: "Founding Engineer",
       logoUrl:
@@ -315,17 +315,12 @@ export const DATA = {
     },
     {
       title: "ANC - Active Noise cancellation",
-      href: "https://anc.sahilgulihar.com/",
+      href: "https://github.com/Sahil-Gulihar/anc",
       dates: "July 27th, 2025",
       active: true,
       description: `An attempt at learning technology behind active noise cancellation and how it works. It used freqeuncy phase inversion to cancel out the noise.`,
       technologies: ["Python", "Flask", "Librosa", "Matplotlib", "Railway"],
       links: [
-        {
-          type: "Website",
-          href: "https://anc.sahilgulihar.com/",
-          icon: <Icons.globe className="size-3" />,
-        },
         {
           type: "Source",
           href: "https://github.com/Sahil-Gulihar/anc",
@@ -355,7 +350,7 @@ export const DATA = {
     },
     {
       title: "Serpent's tongue",
-      href: "https://chat.sahilgulihar.me/",
+      href: "https://ik.imagekit.io/40q2r1dkl/Google%20Chrome%202025-07-08%2012:06:23.mp4?updatedAt=1751957776040",
       dates: "March 14th, 2025",
       active: true,
       description: `An uncensored AI which is achieved by jailbreaking the Gemini API. This project shows the capabilities of AI if &quot; restrictions &quot; are removed.`,
@@ -370,9 +365,9 @@ export const DATA = {
       ],
       links: [
         {
-          type: "Website",
-          href: "https://chat.sahilgulihar.me/",
-          icon: <Icons.globe className="size-3" />,
+          type: "Demo",
+          href: "https://ik.imagekit.io/40q2r1dkl/Google%20Chrome%202025-07-08%2012:06:23.mp4?updatedAt=1751957776040",
+          icon: <Icons.Video className="size-3" />,
         },
       ],
       image: "",
@@ -401,7 +396,7 @@ export const DATA = {
 
     {
       title: "Git a life",
-      href: "https://git.sahilgulihar.me/ ",
+      href: "https://git-a-life.theshiva.xyz/",
       dates: "November 2nd, 2024",
       active: true,
       description:
@@ -433,7 +428,7 @@ export const DATA = {
 
     {
       title: "WebRTC Screensharing",
-      href: "https://screenshare.sahilgulihar.me/",
+      href: "https://github.com/Sahil-Gulihar/another-one",
       dates: "Aug 25th, 2024",
       active: true,
       description:
@@ -449,11 +444,6 @@ export const DATA = {
         "Render",
       ],
       links: [
-        {
-          type: "Website",
-          href: "https://screenshare.sahilgulihar.me/",
-          icon: <Icons.globe className="size-3" />,
-        },
         {
           type: "Source",
           href: "https://github.com/Sahil-Gulihar/another-one/",
@@ -492,7 +482,7 @@ export const DATA = {
     },
     {
       title: "Imagik",
-      href: "https://imagik.sahilgulihar.me/",
+      href: "https://github.com/Sahil-Gulihar/imagik",
       dates: "July 5th, 2024",
       active: true,
       description:
@@ -509,11 +499,6 @@ export const DATA = {
         "Cloudflare Workers",
       ],
       links: [
-        {
-          type: "Website",
-          href: "https://imagik.sahilgulihar.me/",
-          icon: <Icons.globe className="size-3" />,
-        },
         {
           type: "Source",
           href: "https://github.com/sahil-gulihar/imagik",
@@ -578,7 +563,7 @@ export const DATA = {
     },
     {
       title: "Speech to text",
-      href: "https://speech2text.sahilgulihar.me/",
+      href: "https://github.com/Sahil-Gulihar/Speech2Text",
       dates: "April 28th, 2024",
       active: true,
       description:
@@ -595,11 +580,6 @@ export const DATA = {
         "Cloudflare Workers",
       ],
       links: [
-        {
-          type: "Website",
-          href: "https://speech2text.sahilgulihar.me/",
-          icon: <Icons.globe className="size-3" />,
-        },
         {
           type: "Source",
           href: "https://github.com/sahil-gulihar/Speech2Text",
@@ -703,16 +683,16 @@ export const DATA = {
     },
     {
       title: "Skanaus",
-      href: "https://apps.apple.com/us/app/skanaus/id6753877628",
+      href: "https://ik.imagekit.io/40q2r1dkl/Skanaus.mov",
       dates: "2024 - 2025",
       active: true,
       description: `Freelance mobile application deployed on the Apple App Store. Focused on seamless UX and performance.`,
       technologies: ["React Native", "iOS", "Swift", "JavaScript", "API Integration"],
       links: [
         {
-          type: "App Store",
-          href: "https://apps.apple.com/us/app/skanaus/id6753877628",
-          icon: <Icons.globe className="size-3" />,
+          type: "Demo",
+          href: "https://ik.imagekit.io/40q2r1dkl/Skanaus.mov",
+          icon: <Icons.Video className="size-3" />,
         },
       ],
       image: "",
@@ -721,7 +701,7 @@ export const DATA = {
     },
     {
       title: "Bebe App",
-      href: "https://github.com/sahil-gulihar/bebe",
+      href: "https://ik.imagekit.io/40q2r1dkl/Screen%20Recording%202026-04-11%20at%204.17.41%E2%80%AFAM.mov/ik-video.mp4?updatedAt=1775861301705",
       dates: "2024",
       active: true,
       description: `Hobby project exploring mobile development patterns and experimental app architectures.`,
@@ -740,6 +720,21 @@ export const DATA = {
   ],
 
   milestones: [
+    {
+      title: "OpenAssetIO",
+      dates: "December 2026",
+      location: "Open source contribution",
+      description:
+        "Fixed test ordering in the C++ and Python build of OpenAssetIO, an interoperability standard for media production tools.",
+      image: "https://github.com/OpenAssetIO.png",
+      links: [
+        {
+          title: "#1528",
+          icon: <Icons.github className="h-4 w-4" />,
+          href: "https://github.com/OpenAssetIO/OpenAssetIO/pull/1528",
+        },
+      ],
+    },
     {
       title: "OpenTelemetry Android",
       dates: "November 2026",
@@ -766,17 +761,91 @@ export const DATA = {
       ],
     },
     {
-      title: "OpenAssetIO",
-      dates: "December 2026",
-      location: "Open source contribution",
+      title: "Distribution Studio",
+      dates: "April 2026",
+      location: "AI marketing",
       description:
-        "Fixed test ordering in the C++ and Python build of OpenAssetIO, an interoperability standard for media production tools.",
-      image: "https://github.com/OpenAssetIO.png",
+        "Started building an AI CMO that helps products get found through search engines and AI answers.",
+      image: "/milestones/distribution-studio.png",
       links: [
         {
-          title: "#1528",
+          title: "Website",
+          icon: <Icons.globe className="h-4 w-4" />,
+          href: "https://distribution.studio",
+        },
+      ],
+    },
+    {
+      title: "Monster Tamer",
+      dates: "January 2026",
+      location: "Rust, Macroquad",
+      description:
+        "A monster-catching RPG inspired by Pokemon, with turn-based battles, type matchups, shops, and a team of up to six.",
+      image: "/milestones/monster-tamer.png",
+      links: [
+        {
+          title: "Source",
           icon: <Icons.github className="h-4 w-4" />,
-          href: "https://github.com/OpenAssetIO/OpenAssetIO/pull/1528",
+          href: "https://github.com/Sahil-Gulihar/monster-tamer",
+        },
+      ],
+    },
+    {
+      title: "AI benchmark tasks",
+      dates: "December 2025",
+      location: "AI evaluation",
+      description:
+        "Added the first JavaScript tasks to a Python-only benchmark for AI coding agents, covering pathfinding and database connection failures, plus charts comparing results.",
+      image: "/milestones/benchmark.svg",
+      links: [],
+    },
+    {
+      title: "Bucket0",
+      dates: "September 2025",
+      location: "Web, iOS, Android",
+      description:
+        "Launched a cloud storage and file manager with uploads, downloads, and file previews on top of S3.",
+      image: "/milestones/bucket0.svg",
+      links: [
+        {
+          title: "Website",
+          icon: <Icons.globe className="h-4 w-4" />,
+          href: "https://bucket0.com",
+        },
+        {
+          title: "Source",
+          icon: <Icons.github className="h-4 w-4" />,
+          href: "https://github.com/Sahil-Gulihar/bucket0",
+        },
+      ],
+    },
+    {
+      title: "AI Browser",
+      dates: "April 2025",
+      location: "Node.js, Puppeteer",
+      description:
+        "Built a browser that is controlled entirely by AI, using Gemini to decide each step.",
+      image: "/milestones/browser.svg",
+      links: [
+        {
+          title: "Source",
+          icon: <Icons.github className="h-4 w-4" />,
+          href: "https://github.com/Sahil-Gulihar/ai-browser",
+        },
+      ],
+    },
+    {
+      title: "Terminal Graph",
+      dates: "February 2025",
+      location: "Terminal, Linux",
+      description:
+        "A command-line tool that shows your GitHub contribution graph right in the terminal.",
+      image: "/milestones/terminal.svg",
+      links: [
+        {
+          title: "Source",
+          icon: <Icons.github className="h-4 w-4" />,
+          href: "https://github.com/Sahil-Gulihar/terminal-graph",
         },
       ],
     },
@@ -847,12 +916,6 @@ export const DATA = {
 
       links: [
         {
-          title: "Website",
-          icon: <Icons.globe className="h-4 w-4" />,
-          href: "https://imagik.sahilgulihar.me/",
-        },
-
-        {
           title: "Source",
           icon: <Icons.github className="h-4 w-4" />,
           href: "https://github.com/sahil-gulihar/imagik",
@@ -909,11 +972,6 @@ export const DATA = {
       image:
         "https://gdm-catalog-fmapi-prod.imgix.net/ProductLogo/db7b24ca-02e4-4479-b992-7d3590fac768.png",
       links: [
-        {
-          title: "Website",
-          icon: <Icons.globe className="h-4 w-4" />,
-          href: "https://speech2text.sahilgulihar.me/",
-        },
         {
           title: "Source",
           icon: <Icons.github className="h-4 w-4" />,

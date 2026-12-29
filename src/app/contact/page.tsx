@@ -1,7 +1,7 @@
 'use client'
 
 import { motion } from 'framer-motion'
-import { Github, Linkedin, FileText, Mail } from 'lucide-react'
+import { Github, Linkedin, FileText } from 'lucide-react'
 import { SocialLink } from '@/components/social-link'
 import { ContactForm } from '@/components/contact-form'
 
@@ -32,11 +32,6 @@ export default function ContactPage() {
               href="https://drive.google.com/file/d/1LaBFRkK8xgkm_oKPfD-xCGaclCIsUBWd/view?usp=sharing" 
               icon={FileText} 
               label="Resume"
-            />
-            <SocialLink 
-              href="mailto:hire@sahilgulihar.me" 
-              icon={Mail} 
-              label="Email"
             />
           </div>
           

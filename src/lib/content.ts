@@ -63,7 +63,7 @@ export async function getPages(): Promise<Page[]> {
         "## Work experience",
         ...DATA.work.map(
           (w) =>
-            `### ${w.title} at [${w.company}](${w.href})\n\n*${w.start} - ${w.end}, ${w.location}*\n\n${w.description}`
+            `### ${w.title} at ${w.href ? `[${w.company}](${w.href})` : w.company}\n\n*${w.start} - ${w.end}, ${w.location}*\n\n${w.description}`
         ),
         "## Favourite projects",
         ...DATA.latestProjects.map(entry),
