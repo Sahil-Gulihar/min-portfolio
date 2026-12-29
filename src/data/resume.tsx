@@ -1,10 +1,10 @@
 import { Icons } from "@/components/icons";
-import { HomeIcon, Folder,  Smartphone } from "lucide-react";
+import { BookOpen, Folder, HomeIcon, Smartphone } from "lucide-react";
 
 export const DATA = {
   name: "Sahil Gulihar",
   initials: "SG",
-  url: "https://sahilgulihar.com",
+  url: "https://www.sahilgulihar.com",
   location: "Delhi, India",
   locationLink: "https://www.google.com/maps/place/delhi",
   description: "Everything Engineer (Arch btw)",
@@ -37,7 +37,7 @@ export const DATA = {
     { href: "/", icon: HomeIcon, label: "Home" },
     { href: "/projects", icon: Folder, label: "Projects" },
     { href: "/apps", icon: Smartphone, label: "Apps" },
-   
+    { href: "/blog", icon: BookOpen, label: "Blog" },
   ],
   contact: {
     email: "sahilgulihar@gmail.com",
@@ -78,6 +78,18 @@ export const DATA = {
 
   work: [
     {
+      company: "Avenue",
+      badges: [],
+      href: "https://avenueticket.com",
+      location: "Remote",
+      title: "Software Engineer",
+      logoUrl: "https://www.google.com/s2/favicons?domain=avenueticket.com&sz=128",
+      start: "November 2026",
+      end: "Present",
+      description:
+        "Avenue is an event ticketing platform. Working across the API, buyer website, and organizer app. Built live seat maps that push availability changes to buyers over server-sent events, artist pages that connect performers across events, and a full blog platform with its own API and editor. Also improved how events, cities, and organizers show up in search, and made every page readable by AI agents as Markdown.",
+    },
+    {
       company: "Ornn",
       badges: [],
       href: "https://ornn.com",
@@ -104,7 +116,7 @@ export const DATA = {
     {
       company: "Navdyut AI",
       badges: [],
-      href: "https://navdyut.ai",
+      href: "",
       location: "Remote",
       title: "Founding Engineer",
       logoUrl: "https://i.imgur.com/dTSedJ9.png",
@@ -116,7 +128,7 @@ export const DATA = {
     {
       company: "Innfraone Pvt Ltd",
       badges: [],
-      href: "https://innfraone.com",
+      href: "",
       location: "Remote",
       title: "Founding Engineer",
       logoUrl:
@@ -133,8 +145,7 @@ export const DATA = {
       badges: [],
       location: "Remote",
       title: "Community growth intern",
-      logoUrl:
-        "https://yt3.googleusercontent.com/COevS00sZDbVXOwMeI4JspPSfvjQTxsnC1LSTSsfI15N0P2ziQph2j4j4tNIb38BTmvPR5oB=s900-c-k-c0x00ffffff-no-rj",
+      logoUrl: "/100xdevs.jpg",
       start: "July 2024",
       end: "December 2024",
       description:
@@ -174,6 +185,45 @@ export const DATA = {
     },
   ],
   projects: [
+    {
+      title: "MoonRoom.tv",
+      href: "https://moonroom.tv",
+      dates: "October 2026 - Present",
+      active: true,
+      description: `A Chrome extension that keeps any video or song in sync with friends, on any site. Anyone in the room can play, pause and seek for everybody.`,
+      technologies: ["Chrome Extension", "WebSockets", "WebRTC", "Cloudflare Workers", "Next.js"],
+      links: [
+        {
+          type: "Website",
+          href: "https://moonroom.tv",
+          icon: <Icons.globe className="size-3" />,
+        },
+        {
+          type: "Chrome Web Store",
+          href: "https://chromewebstore.google.com/detail/moonroomtv-universal-watc/iemgbempjnpbncdganppfhiilahdkkea",
+          icon: <Icons.globe className="size-3" />,
+        },
+      ],
+      image: "/projects/moonroom.jpg",
+      video: "",
+    },
+    {
+      title: "Kernel",
+      href: "https://kernel.sahilgulihar.com",
+      dates: "December 2026",
+      active: true,
+      description: `Play Doom, open Windows 1.01, or drop into a real Linux shell, all in a browser tab. Pick from 13 systems and games, press start, and a whole PC boots in front of you with nothing to install. I built the interface on top of v86, an open source PC emulator.`,
+      technologies: ["JavaScript", "WebAssembly", "v86"],
+      links: [
+        {
+          type: "Website",
+          href: "https://kernel.sahilgulihar.com",
+          icon: <Icons.globe className="size-3" />,
+        },
+      ],
+      image: "/projects/kernel.jpg",
+      video: "",
+    },
             {
       title: "Distribution Studio",
       href: "https://distribution.studio",
@@ -282,17 +332,12 @@ export const DATA = {
     },
     {
       title: "ANC - Active Noise cancellation",
-      href: "https://anc.sahilgulihar.com/",
+      href: "https://github.com/Sahil-Gulihar/anc",
       dates: "July 27th, 2025",
       active: true,
       description: `An attempt at learning technology behind active noise cancellation and how it works. It used freqeuncy phase inversion to cancel out the noise.`,
       technologies: ["Python", "Flask", "Librosa", "Matplotlib", "Railway"],
       links: [
-        {
-          type: "Website",
-          href: "https://anc.sahilgulihar.com/",
-          icon: <Icons.globe className="size-3" />,
-        },
         {
           type: "Source",
           href: "https://github.com/Sahil-Gulihar/anc",
@@ -322,7 +367,7 @@ export const DATA = {
     },
     {
       title: "Serpent's tongue",
-      href: "https://chat.sahilgulihar.me/",
+      href: "https://ik.imagekit.io/40q2r1dkl/Google%20Chrome%202025-07-08%2012:06:23.mp4?updatedAt=1751957776040",
       dates: "March 14th, 2025",
       active: true,
       description: `An uncensored AI which is achieved by jailbreaking the Gemini API. This project shows the capabilities of AI if &quot; restrictions &quot; are removed.`,
@@ -337,9 +382,9 @@ export const DATA = {
       ],
       links: [
         {
-          type: "Website",
-          href: "https://chat.sahilgulihar.me/",
-          icon: <Icons.globe className="size-3" />,
+          type: "Demo",
+          href: "https://ik.imagekit.io/40q2r1dkl/Google%20Chrome%202025-07-08%2012:06:23.mp4?updatedAt=1751957776040",
+          icon: <Icons.Video className="size-3" />,
         },
       ],
       image: "",
@@ -368,7 +413,7 @@ export const DATA = {
 
     {
       title: "Git a life",
-      href: "https://git.sahilgulihar.me/ ",
+      href: "https://git-a-life.theshiva.xyz/",
       dates: "November 2nd, 2024",
       active: true,
       description:
@@ -400,7 +445,7 @@ export const DATA = {
 
     {
       title: "WebRTC Screensharing",
-      href: "https://screenshare.sahilgulihar.me/",
+      href: "https://github.com/Sahil-Gulihar/another-one",
       dates: "Aug 25th, 2024",
       active: true,
       description:
@@ -416,11 +461,6 @@ export const DATA = {
         "Render",
       ],
       links: [
-        {
-          type: "Website",
-          href: "https://screenshare.sahilgulihar.me/",
-          icon: <Icons.globe className="size-3" />,
-        },
         {
           type: "Source",
           href: "https://github.com/Sahil-Gulihar/another-one/",
@@ -459,7 +499,7 @@ export const DATA = {
     },
     {
       title: "Imagik",
-      href: "https://imagik.sahilgulihar.me/",
+      href: "https://github.com/Sahil-Gulihar/imagik",
       dates: "July 5th, 2024",
       active: true,
       description:
@@ -476,11 +516,6 @@ export const DATA = {
         "Cloudflare Workers",
       ],
       links: [
-        {
-          type: "Website",
-          href: "https://imagik.sahilgulihar.me/",
-          icon: <Icons.globe className="size-3" />,
-        },
         {
           type: "Source",
           href: "https://github.com/sahil-gulihar/imagik",
@@ -545,7 +580,7 @@ export const DATA = {
     },
     {
       title: "Speech to text",
-      href: "https://speech2text.sahilgulihar.me/",
+      href: "https://github.com/Sahil-Gulihar/Speech2Text",
       dates: "April 28th, 2024",
       active: true,
       description:
@@ -562,11 +597,6 @@ export const DATA = {
         "Cloudflare Workers",
       ],
       links: [
-        {
-          type: "Website",
-          href: "https://speech2text.sahilgulihar.me/",
-          icon: <Icons.globe className="size-3" />,
-        },
         {
           type: "Source",
           href: "https://github.com/sahil-gulihar/Speech2Text",
@@ -670,16 +700,16 @@ export const DATA = {
     },
     {
       title: "Skanaus",
-      href: "https://apps.apple.com/us/app/skanaus/id6753877628",
+      href: "https://ik.imagekit.io/40q2r1dkl/Skanaus.mov",
       dates: "2024 - 2025",
       active: true,
       description: `Freelance mobile application deployed on the Apple App Store. Focused on seamless UX and performance.`,
       technologies: ["React Native", "iOS", "Swift", "JavaScript", "API Integration"],
       links: [
         {
-          type: "App Store",
-          href: "https://apps.apple.com/us/app/skanaus/id6753877628",
-          icon: <Icons.globe className="size-3" />,
+          type: "Demo",
+          href: "https://ik.imagekit.io/40q2r1dkl/Skanaus.mov",
+          icon: <Icons.Video className="size-3" />,
         },
       ],
       image: "",
@@ -688,7 +718,7 @@ export const DATA = {
     },
     {
       title: "Bebe App",
-      href: "https://github.com/sahil-gulihar/bebe",
+      href: "https://ik.imagekit.io/40q2r1dkl/Screen%20Recording%202026-04-11%20at%204.17.41%E2%80%AFAM.mov/ik-video.mp4?updatedAt=1775861301705",
       dates: "2024",
       active: true,
       description: `Hobby project exploring mobile development patterns and experimental app architectures.`,
@@ -707,6 +737,135 @@ export const DATA = {
   ],
 
   milestones: [
+    {
+      title: "OpenAssetIO",
+      dates: "December 2026",
+      location: "Open source contribution",
+      description:
+        "Fixed test ordering in the C++ and Python build of OpenAssetIO, an interoperability standard for media production tools.",
+      image: "https://github.com/OpenAssetIO.png",
+      links: [
+        {
+          title: "#1528",
+          icon: <Icons.github className="h-4 w-4" />,
+          href: "https://github.com/OpenAssetIO/OpenAssetIO/pull/1528",
+        },
+      ],
+    },
+    {
+      title: "OpenTelemetry Android",
+      dates: "November 2026",
+      location: "Open source contribution",
+      description:
+        "Merged three fixes that stop errors inside the telemetry library from crashing the Android apps that use it, covering network changes, touch events, and activity lifecycle callbacks.",
+      image: "https://github.com/open-telemetry.png",
+      links: [
+        {
+          title: "#2260",
+          icon: <Icons.github className="h-4 w-4" />,
+          href: "https://github.com/open-telemetry/opentelemetry-android/pull/2260",
+        },
+        {
+          title: "#2261",
+          icon: <Icons.github className="h-4 w-4" />,
+          href: "https://github.com/open-telemetry/opentelemetry-android/pull/2261",
+        },
+        {
+          title: "#2263",
+          icon: <Icons.github className="h-4 w-4" />,
+          href: "https://github.com/open-telemetry/opentelemetry-android/pull/2263",
+        },
+      ],
+    },
+    {
+      title: "Distribution Studio",
+      dates: "April 2026",
+      location: "AI marketing",
+      description:
+        "Started building an AI CMO that helps products get found through search engines and AI answers.",
+      image: "/milestones/distribution-studio.png",
+      links: [
+        {
+          title: "Website",
+          icon: <Icons.globe className="h-4 w-4" />,
+          href: "https://distribution.studio",
+        },
+      ],
+    },
+    {
+      title: "Monster Tamer",
+      dates: "January 2026",
+      location: "Rust, Macroquad",
+      description:
+        "A monster-catching RPG inspired by Pokemon, with turn-based battles, type matchups, shops, and a team of up to six.",
+      image: "/milestones/monster-tamer.png",
+      links: [
+        {
+          title: "Source",
+          icon: <Icons.github className="h-4 w-4" />,
+          href: "https://github.com/Sahil-Gulihar/monster-tamer",
+        },
+      ],
+    },
+    {
+      title: "AI benchmark tasks",
+      dates: "December 2025",
+      location: "AI evaluation",
+      description:
+        "Added the first JavaScript tasks to a Python-only benchmark for AI coding agents, covering pathfinding and database connection failures, plus charts comparing results.",
+      image: "/milestones/benchmark.svg",
+      links: [],
+    },
+    {
+      title: "Bucket0",
+      dates: "September 2025",
+      location: "Web, iOS, Android",
+      description:
+        "Launched a cloud storage and file manager with uploads, downloads, and file previews on top of S3.",
+      image: "/milestones/bucket0.svg",
+      links: [
+        {
+          title: "Website",
+          icon: <Icons.globe className="h-4 w-4" />,
+          href: "https://bucket0.com",
+        },
+        {
+          title: "Source",
+          icon: <Icons.github className="h-4 w-4" />,
+          href: "https://github.com/Sahil-Gulihar/bucket0",
+        },
+      ],
+    },
+    {
+      title: "AI Browser",
+      dates: "April 2025",
+      location: "Node.js, Puppeteer",
+      description:
+        "Built a browser that is controlled entirely by AI, using Gemini to decide each step.",
+      image: "/milestones/browser.svg",
+      links: [
+        {
+          title: "Source",
+          icon: <Icons.github className="h-4 w-4" />,
+          href: "https://github.com/Sahil-Gulihar/ai-browser",
+        },
+      ],
+    },
+    {
+      title: "Terminal Graph",
+      dates: "February 2025",
+      location: "Terminal, Linux",
+      description:
+        "A command-line tool that shows your GitHub contribution graph right in the terminal.",
+      image: "/milestones/terminal.svg",
+      links: [
+        {
+          title: "Source",
+          icon: <Icons.github className="h-4 w-4" />,
+          href: "https://github.com/Sahil-Gulihar/terminal-graph",
+        },
+      ],
+    },
     {
       title: "Image Upscale",
       dates: "October 3rd, 2024",
@@ -755,8 +914,7 @@ export const DATA = {
       location: "Arch Linux",
       description:
         "A bare-minimum, k6-style load tester that uses Rust's multithreading to send concurrent requests to a target server and stress-test it under load.",
-      image:
-        "https://cionews.co.in/wp-content/uploads/2024/08/Article-Main-Image-42.png",
+      image: "/milestones/rust.png",
       links: [
         {
           title: "Github",
@@ -775,12 +933,6 @@ export const DATA = {
 
       links: [
         {
-          title: "Website",
-          icon: <Icons.globe className="h-4 w-4" />,
-          href: "https://imagik.sahilgulihar.me/",
-        },
-
-        {
           title: "Source",
           icon: <Icons.github className="h-4 w-4" />,
           href: "https://github.com/sahil-gulihar/imagik",
@@ -793,8 +945,7 @@ export const DATA = {
       location: "Terminal, Linux",
       description:
         "Was tired of running rm -rf node_modules, so I made a cli tool to do it for me. Nested directories and all.",
-      image:
-        "https://camo.githubusercontent.com/0ce867917cbb4d87067b118cb0e6754f133388dbc51d72b4e6b490851a094e8a/68747470733a2f2f6e706b696c6c2e6a732e6f72672f696d672f6e706b696c6c2d73636f70652d6d6f6e6f2e737667",
+      image: "/milestones/npm.svg",
       links: [],
     },
     {
@@ -839,11 +990,6 @@ export const DATA = {
         "https://gdm-catalog-fmapi-prod.imgix.net/ProductLogo/db7b24ca-02e4-4479-b992-7d3590fac768.png",
       links: [
         {
-          title: "Website",
-          icon: <Icons.globe className="h-4 w-4" />,
-          href: "https://speech2text.sahilgulihar.me/",
-        },
-        {
           title: "Source",
           icon: <Icons.github className="h-4 w-4" />,
           href: "https://github.com/sahil-gulihar/speech2text",
@@ -856,8 +1002,7 @@ export const DATA = {
       location: "IIIT Delhi",
       description:
         "Developed a [GAN]-based vocoder for real-time speech-to-text (S2T) using Whisper and Bark models. The system provides efficient S2T conversion by leveraging generative adversarial networks for high-quality audio processing, enabling real-time transcription and audio manipulation.",
-      image:
-        "https://static.vecteezy.com/system/resources/previews/002/468/372/non_2x/language-translation-icon-concept-with-speech-bubble-free-vector.jpg",
+      image: "/milestones/waveform.svg",
       win: "1st Place Winner",
       links: [
         {

@@ -37,13 +37,14 @@ export async function markdownToHTML(markdown: string) {
 }
 
 export async function getPost(slug: string) {
-  const filePath = path.join("content", `${slug}.mdx`);
+  const filePath = path.join(process.cwd(), "content", `${slug}.mdx`);
   let source = fs.readFileSync(filePath, "utf-8");
   const { content: rawContent, data: metadata } = matter(source);
   const content = await markdownToHTML(rawContent);
   return {
     source: content,
-    metadata,
+    markdown: rawContent,
+    metadata: metadata as Metadata,
     slug,
   };
 }
@@ -53,16 +54,21 @@ async function getAllPosts(dir: string) {
   return Promise.all(
     mdxFiles.map(async (file) => {
       let slug = path.basename(file, path.extname(file));
-      let { metadata, source } = await getPost(slug);
+      let { metadata, source, markdown } = await getPost(slug);
       return {
         metadata,
         slug,
         source,
+        markdown,
       };
     })
   );
 }
 
+/** All posts, newest first. */
 export async function getBlogPosts() {
-  return getAllPosts(path.join(process.cwd(), "content"));
+  const posts = await getAllPosts(path.join(process.cwd(), "content"));
+  return posts.sort((a, b) =>
+    b.metadata.publishedAt.localeCompare(a.metadata.publishedAt)
+  );
 }

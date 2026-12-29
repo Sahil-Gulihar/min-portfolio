@@ -1,0 +1,64 @@
+---
+title: "Telemetry should never crash your app"
+publishedAt: "2026-12-30"
+summary: "What I learned from three small fixes to OpenTelemetry Android, where an error in the monitoring code could take down the app it was monitoring."
+---
+
+You add a monitoring library to find out why your app crashes. It should not become one of the reasons.
+
+That was the idea behind [an issue in OpenTelemetry Android](https://github.com/open-telemetry/opentelemetry-android/issues/2233). The library hooks into activity lifecycle events, touch events, and network changes. Many of those hooks run on the main thread, inside the app's own code path, and several had nothing to catch an exception. If the telemetry code threw, the app could go down with it.
+
+Another contributor had already [fixed the first part](https://github.com/open-telemetry/opentelemetry-android/pull/2240). I picked up the rest in three pull requests.
+
+## Touch events
+
+The library wraps the window callback so it can record clicks. It generated the click event first, then passed the touch on to the app. If generating the event failed, the app never received the touch.
+
+The fix is a `try/catch`, but where it goes matters:
+
+```kotlin
+try {
+    composeClickEventGenerator.generateClick(event)
+} catch (e: Exception) {
+    // click tracking must never break touch dispatch for the host app
+    Log.w(RumConstants.OTEL_RUM_LOG_TAG, "Failed to generate click event", e)
+}
+```
+
+Only the telemetry call is inside the block. If the app's own callback throws, that exception still goes through. Hiding it would mean the monitoring library was covering up real bugs in the app, which is arguably worse than crashing.
+
+So there are two tests: one checks that the touch still arrives when click tracking fails, and the other checks that the app's own exceptions are not swallowed.
+
+## Network changes
+
+When the network changes, the library runs a list of extractors that add details to the event. Users can supply their own, so this code can run something the library has never seen.
+
+One `try/catch` around everything would stop the crash, but a single bad extractor would lose the whole event. Instead, each extractor is guarded separately. A broken one loses only its own details, and the event is still sent.
+
+## Activity lifecycle
+
+This one was mostly repetition: 24 callbacks across two classes, all needing the same protection. A small inline helper kept it readable:
+
+```kotlin
+private inline fun guarded(
+    callback: String,
+    block: () -> Unit,
+) {
+    try {
+        block()
+    } catch (e: Exception) {
+        // runs inside the host app's lifecycle dispatch on the main thread, so it must not throw
+        Log.w(RumConstants.OTEL_RUM_LOG_TAG, "Exception in activity lifecycle callback $callback", e)
+    }
+}
+```
+
+The callback name goes into the log, so a failure can still be traced.
+
+## What I took from it
+
+- **Code that runs inside someone else's app is a guest.** When it fails, it should lose its own data and nothing more.
+- **Catch as little as possible.** Guard your own call, not the host's.
+- **Test the failure.** The lifecycle tests use a tracer that always throws, and they fail without the fix.
+
+The pull requests are [#2260](https://github.com/open-telemetry/opentelemetry-android/pull/2260), [#2261](https://github.com/open-telemetry/opentelemetry-android/pull/2261), and [#2263](https://github.com/open-telemetry/opentelemetry-android/pull/2263).
