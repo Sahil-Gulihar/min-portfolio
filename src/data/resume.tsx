@@ -1,10 +1,10 @@
 import { Icons } from "@/components/icons";
-import { HomeIcon, Folder,  Smartphone } from "lucide-react";
+import { BookOpen, Folder, HomeIcon, Smartphone } from "lucide-react";
 
 export const DATA = {
   name: "Sahil Gulihar",
   initials: "SG",
-  url: "https://sahilgulihar.com",
+  url: "https://www.sahilgulihar.com",
   location: "Delhi, India",
   locationLink: "https://www.google.com/maps/place/delhi",
   description: "Everything Engineer (Arch btw)",
@@ -37,7 +37,7 @@ export const DATA = {
     { href: "/", icon: HomeIcon, label: "Home" },
     { href: "/projects", icon: Folder, label: "Projects" },
     { href: "/apps", icon: Smartphone, label: "Apps" },
-   
+    { href: "/blog", icon: BookOpen, label: "Blog" },
   ],
   contact: {
     email: "sahilgulihar@gmail.com",
@@ -77,6 +77,18 @@ export const DATA = {
   },
 
   work: [
+    {
+      company: "Avenue",
+      badges: [],
+      href: "https://avenueticket.com",
+      location: "Remote",
+      title: "Software Engineer",
+      logoUrl: "https://www.google.com/s2/favicons?domain=avenueticket.com&sz=128",
+      start: "November 2026",
+      end: "Present",
+      description:
+        "Avenue is an event ticketing platform. Working across the API, buyer website, and organizer app. Built live seat maps that push availability changes to buyers over server-sent events, artist pages that connect performers across events, and a full blog platform with its own API and editor. Also improved how events, cities, and organizers show up in search, and made every page readable by AI agents as Markdown.",
+    },
     {
       company: "Ornn",
       badges: [],
@@ -133,8 +145,7 @@ export const DATA = {
       badges: [],
       location: "Remote",
       title: "Community growth intern",
-      logoUrl:
-        "https://yt3.googleusercontent.com/COevS00sZDbVXOwMeI4JspPSfvjQTxsnC1LSTSsfI15N0P2ziQph2j4j4tNIb38BTmvPR5oB=s900-c-k-c0x00ffffff-no-rj",
+      logoUrl: "/100xdevs.jpg",
       start: "July 2024",
       end: "December 2024",
       description:
@@ -174,6 +185,28 @@ export const DATA = {
     },
   ],
   projects: [
+    {
+      title: "MoonRoom.tv",
+      href: "https://moonroom.tv",
+      dates: "October 2026 - Present",
+      active: true,
+      description: `A Chrome extension that keeps any video or song in sync with friends, on any site. Anyone in the room can play, pause and seek for everybody.`,
+      technologies: ["Chrome Extension", "WebSockets", "WebRTC", "Cloudflare Workers", "Next.js"],
+      links: [
+        {
+          type: "Website",
+          href: "https://moonroom.tv",
+          icon: <Icons.globe className="size-3" />,
+        },
+        {
+          type: "Chrome Web Store",
+          href: "https://chromewebstore.google.com/detail/moonroomtv-universal-watc/iemgbempjnpbncdganppfhiilahdkkea",
+          icon: <Icons.globe className="size-3" />,
+        },
+      ],
+      image: "/projects/moonroom.jpg",
+      video: "",
+    },
             {
       title: "Distribution Studio",
       href: "https://distribution.studio",
@@ -708,6 +741,46 @@ export const DATA = {
 
   milestones: [
     {
+      title: "OpenTelemetry Android",
+      dates: "November 2026",
+      location: "Open source contribution",
+      description:
+        "Merged three fixes that stop errors inside the telemetry library from crashing the Android apps that use it, covering network changes, touch events, and activity lifecycle callbacks.",
+      image: "https://github.com/open-telemetry.png",
+      links: [
+        {
+          title: "#2260",
+          icon: <Icons.github className="h-4 w-4" />,
+          href: "https://github.com/open-telemetry/opentelemetry-android/pull/2260",
+        },
+        {
+          title: "#2261",
+          icon: <Icons.github className="h-4 w-4" />,
+          href: "https://github.com/open-telemetry/opentelemetry-android/pull/2261",
+        },
+        {
+          title: "#2263",
+          icon: <Icons.github className="h-4 w-4" />,
+          href: "https://github.com/open-telemetry/opentelemetry-android/pull/2263",
+        },
+      ],
+    },
+    {
+      title: "OpenAssetIO",
+      dates: "December 2026",
+      location: "Open source contribution",
+      description:
+        "Fixed test ordering in the C++ and Python build of OpenAssetIO, an interoperability standard for media production tools.",
+      image: "https://github.com/OpenAssetIO.png",
+      links: [
+        {
+          title: "#1528",
+          icon: <Icons.github className="h-4 w-4" />,
+          href: "https://github.com/OpenAssetIO/OpenAssetIO/pull/1528",
+        },
+      ],
+    },
+    {
       title: "Image Upscale",
       dates: "October 3rd, 2024",
       location: "NPX package",
@@ -755,8 +828,7 @@ export const DATA = {
       location: "Arch Linux",
       description:
         "A bare-minimum, k6-style load tester that uses Rust's multithreading to send concurrent requests to a target server and stress-test it under load.",
-      image:
-        "https://cionews.co.in/wp-content/uploads/2024/08/Article-Main-Image-42.png",
+      image: "/milestones/rust.png",
       links: [
         {
           title: "Github",
@@ -793,8 +865,7 @@ export const DATA = {
       location: "Terminal, Linux",
       description:
         "Was tired of running rm -rf node_modules, so I made a cli tool to do it for me. Nested directories and all.",
-      image:
-        "https://camo.githubusercontent.com/0ce867917cbb4d87067b118cb0e6754f133388dbc51d72b4e6b490851a094e8a/68747470733a2f2f6e706b696c6c2e6a732e6f72672f696d672f6e706b696c6c2d73636f70652d6d6f6e6f2e737667",
+      image: "/milestones/npm.svg",
       links: [],
     },
     {
@@ -856,8 +927,7 @@ export const DATA = {
       location: "IIIT Delhi",
       description:
         "Developed a [GAN]-based vocoder for real-time speech-to-text (S2T) using Whisper and Bark models. The system provides efficient S2T conversion by leveraging generative adversarial networks for high-quality audio processing, enabling real-time transcription and audio manipulation.",
-      image:
-        "https://static.vecteezy.com/system/resources/previews/002/468/372/non_2x/language-translation-icon-concept-with-speech-bubble-free-vector.jpg",
+      image: "/milestones/waveform.svg",
       win: "1st Place Winner",
       links: [
         {
