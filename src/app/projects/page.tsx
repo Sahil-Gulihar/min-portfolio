@@ -1,6 +1,6 @@
 
 import BlurFade from "@/components/magicui/blur-fade";
-import type { Metadata } from "next";
+import { pageMetadata } from "@/lib/metadata";
 
 import { ProjectCard } from "@/components/project-card";
 
@@ -9,43 +9,12 @@ import { ProjectCard } from "@/components/project-card";
 import { DATA } from "@/data/resume";
 const BLUR_FADE_DELAY = 0.04;
 
-export const metadata: Metadata = {
-  metadataBase: new URL(DATA.url),
-  title: {
-
-    default: "Sahil Gulihar | Projects",
-    template: `All Projects by Sahil Gulihar`,
-  },
-  description: `Check out all the projects made by Sahil Gulihar`,
-  openGraph: {
-    title: `${DATA.name}`,
-    description: "This is a Portfolio website for Sahil Gulihar",
-    url: DATA.url,
-    siteName: `${DATA.name}`,
-    locale: "en_US",
-    type: "website",
-    images: ['https://i.imgur.com/GeM8sL6.png', 'https://i.imgur.com/9Bga867.png']
-  },
-  robots: {
-    index: true,
-    follow: true,
-    googleBot: {
-      index: true,
-      follow: true,
-      "max-video-preview": -1,
-      "max-image-preview": "large",
-      "max-snippet": -1,
-    },
-  },
-  twitter: {
-    title: `${DATA.name}`,
-    card: "summary_large_image",
-  },
-  verification: {
-    google: "",
-    yandex: "",
-  },
-};
+export const metadata = pageMetadata({
+  path: "/projects",
+  title: "Projects",
+  description:
+    "Projects by Sahil Gulihar: AI tools, web apps, browser extensions, and command-line utilities.",
+});
 
 function Projects() {
   return (
@@ -58,9 +27,9 @@ function Projects() {
             <div className="flex flex-col items-center justify-center space-y-4 text-center">
               <div className="space-y-2 pb-8">
                 
-                <h2 className="text-3xl font-bold tracking-tighter sm:text-5xl">
+                <h1 className="text-3xl font-bold tracking-tighter sm:text-5xl">
                   Check out all of my projects
-                </h2>
+                </h1>
                 <p className="text-muted-foreground md:text-xl/relaxed lg:text-base/relaxed xl:text-xl/relaxed">
                   I&apos;ve worked on a variety of projects, from simple
                   websites to complex web applications. Mostly CLI Tools and small utility work

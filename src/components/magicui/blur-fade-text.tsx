@@ -6,6 +6,7 @@ import { useMemo } from "react";
 
 interface BlurFadeTextProps {
   text: string;
+  as?: "div" | "h1";
   className?: string;
   variant?: {
     hidden: { y: number };
@@ -19,6 +20,7 @@ interface BlurFadeTextProps {
 }
 const BlurFadeText = ({
   text,
+  as: Wrapper = "div",
   className,
   variant,
   characterDelay = 0.03,
@@ -35,7 +37,7 @@ const BlurFadeText = ({
 
   if (animateByCharacter) {
     return (
-      <div className="flex">
+      <Wrapper className="flex">
         <AnimatePresence>
           {characters.map((char, i) => (
             <motion.span
@@ -56,12 +58,12 @@ const BlurFadeText = ({
             </motion.span>
           ))}
         </AnimatePresence>
-      </div>
+      </Wrapper>
     );
   }
 
   return (
-    <div className="flex">
+    <Wrapper className="flex">
       <AnimatePresence>
         <motion.span
           initial="hidden"
@@ -78,7 +80,7 @@ const BlurFadeText = ({
           {text}
         </motion.span>
       </AnimatePresence>
-    </div>
+    </Wrapper>
   );
 };
 

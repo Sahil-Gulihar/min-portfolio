@@ -81,6 +81,7 @@ export function ContactForm() {
         <Input
           {...register('name', { required: 'Name is required' })}
           placeholder="Your Name"
+          aria-label="Your name"
           className="bg-background"
         />
         {errors.name && <p className="text-sm text-red-500">{errors.name.message}</p>}
@@ -95,6 +96,7 @@ export function ContactForm() {
           })}
           type="email"
           placeholder="Your Email"
+          aria-label="Your email"
           className="bg-background"
         />
         {errors.email && <p className="text-sm text-red-500">{errors.email.message}</p>}
@@ -102,6 +104,7 @@ export function ContactForm() {
         <Textarea
           {...register('message', { required: 'Message is required' })}
           placeholder="Your Message"
+          aria-label="Your message"
           className="bg-background"
           rows={4}
         />

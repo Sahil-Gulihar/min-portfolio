@@ -7,19 +7,69 @@ import { WorkExperience } from "@/components/work-experience";
 import { Avatar, AvatarFallback, AvatarImage } from "@/components/ui/avatar";
 import { Badge } from "@/components/ui/badge";
 import { DATA } from "@/data/resume";
+import type { Metadata } from "next";
 import Link from "next/link";
 import Markdown from "react-markdown";
 
 const BLUR_FADE_DELAY = 0.04;
 
+export const metadata: Metadata = { alternates: { canonical: "/" } };
+
+const { GitHub, X } = DATA.contact.social;
+
+const jsonLd = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "ProfilePage",
+      "@id": `${DATA.url}/#profile`,
+      url: DATA.url,
+      name: DATA.name,
+      mainEntity: { "@id": `${DATA.url}/#person` },
+    },
+    {
+      "@type": "Person",
+      "@id": `${DATA.url}/#person`,
+      name: DATA.name,
+      url: DATA.url,
+      image: DATA.avatarUrl,
+      jobTitle: DATA.work[0].title,
+      worksFor: {
+        "@type": "Organization",
+        name: DATA.work[0].company,
+        url: DATA.work[0].href,
+      },
+      address: {
+        "@type": "PostalAddress",
+        addressLocality: "Delhi",
+        addressCountry: "IN",
+      },
+      knowsAbout: DATA.skills,
+      sameAs: [GitHub.url, X.url, "https://linkedin.com/in/sahil-gulihar"],
+    },
+    {
+      "@type": "WebSite",
+      "@id": `${DATA.url}/#website`,
+      url: DATA.url,
+      name: DATA.name,
+      publisher: { "@id": `${DATA.url}/#person` },
+    },
+  ],
+};
+
 export default function Page() {
   return (
     <main className="flex flex-col min-h-[100dvh] space-y-10">
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
+      />
       <section id="hero">
         <div className="mx-auto w-full max-w-2xl space-y-8">
           <div className="gap-2 flex justify-between">
             <div className="flex-col flex flex-1 space-y-1.5">
               <BlurFadeText
+                as="h1"
                 delay={BLUR_FADE_DELAY}
                 className="text-3xl font-bold tracking-tighter sm:text-5xl xl:text-6xl/none"
                 yOffset={8}
