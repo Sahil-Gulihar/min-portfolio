@@ -1,0 +1,28 @@
+---
+title: "a whole watch party in 37KB"
+publishedAt: "2026-12-31"
+summary: "i built MoonRoom, a 37KB Chrome extension that turns almost any site into a watch party. no accounts, no host, and the video never touches my server."
+image: "/projects/moonroom.jpg"
+---
+
+the whole extension is 37KB. that's a watch party for almost any site on the internet.
+
+it's a chrome extension called [MoonRoom](https://moonroom.tv). open a room on the tab you're watching, send the link, and everyone's on the same second. anyone can pause. anyone can skip back. there's no host.
+
+![MoonRoom.tv watch party extension logo over a full moon rising from a dark sea](/projects/moonroom.jpg)
+
+you know how this normally goes. someone counts down from three on a call. someone presses play late. then it's "wait, go back ten seconds" for the next two hours.
+
+the obvious fix is screen sharing. now one laptop is streaming a movie to the whole group, it looks like it was filmed on a potato, and netflix just gives everyone a black screen.
+
+so MoonRoom doesn't send the movie. everyone plays it on their own account, and only the small stuff goes through my server. play, pause, seek, speed, chat. that's why syncing works on netflix too.
+
+phones were the fun part. there's no extension to install there, so the invite link opens a remote in the browser instead. or you stream your tab straight to a friend's phone over WebRTC, browser to browser. my server still never sees the video.
+
+netflix, prime, disney+ and spotify block that last part with DRM, so there you get sync and the remote. on a site without DRM you get all of it, the way it's meant to work. which site that is, i don't ask.
+
+no accounts. no ads. no trackers. rooms live in memory on Cloudflare and they're gone when the last person leaves. there's no database, so there's no list of what you watched sitting on my server.
+
+i started it in october 2026. by november 5 it was on the [Chrome Web Store](https://chromewebstore.google.com/detail/moonroomtv-universal-watc/iemgbempjnpbncdganppfhiilahdkkea).
+
+pick a movie, send the link. nobody has to count to three.
