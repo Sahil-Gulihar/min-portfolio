@@ -163,9 +163,9 @@ const DETAILS: Details[] = [
   {
     slug: "floodrust",
     item: "Floodrust",
-    title: "Floodrust demo: a small multithreaded load tester in Rust",
+    title: "Floodrust demo: a Rust DDoS utility using a flood ping technique",
     description:
-      "Floodrust is a bare-minimum load-testing tool written in Rust. The demo starts it from the terminal with a URL and a duration, runs the threads side by side, and ends with packet, loss and bandwidth statistics for each one.",
+      "Floodrust is a DDoS utility written in Rust that uses a flood ping technique. The demo runs the multithreaded utility from the terminal and shows its packet, loss and bandwidth statistics. Intended for educational use on systems you have permission to test.",
     uploadDate: "2024-11-28T16:18:07Z",
     duration: 20.78,
     width: 854,

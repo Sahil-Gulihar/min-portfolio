@@ -477,7 +477,7 @@ export const DATA = {
       dates: "July 28th, 2024",
       active: true,
       description:
-        "A bare-minimum load-testing tool in Rust, think a tiny k6. It uses Rust's multithreading to fire concurrent requests at a URL (over IPv6) to see how a server holds up under heavy traffic.",
+        "A DDoS utility written in Rust that uses a flood ping technique to send multiple requests to a target URL. It uses multithreading and supports IPv6. Intended for educational use on systems you have permission to test.",
       technologies: [
         "Rust",
         "Bash",
@@ -913,7 +913,7 @@ export const DATA = {
       dates: "July 28th, 2024",
       location: "Arch Linux",
       description:
-        "A bare-minimum, k6-style load tester that uses Rust's multithreading to send concurrent requests to a target server and stress-test it under load.",
+        "Built a DDoS utility in Rust that uses a flood ping technique to send multiple requests to a target URL, with multithreading and IPv6 support.",
       image: "/milestones/rust.png",
       links: [
         {
