@@ -1,0 +1,23 @@
+---
+title: "i built an email platform in under 3 weeks"
+publishedAt: "2026-12-31"
+summary: "i built Nimu's email platform on AWS SES and NestJS in under 3 weeks. 10K+ emails a month, and it stops a bad campaign before it hurts the sender."
+---
+
+under 3 weeks. that's how long it took me to build the email platform behind [Nimu](https://nimu.app). it sends 10K+ emails a month for 5+ B2B clients.
+
+Nimu is an AI that runs your marketing from one prompt. you tell it what you want, it writes the campaign and sends it. the sending part was mine.
+
+people hear "email platform" and think it's one API call. sending an email is one API call. getting it into the inbox is the actual job.
+
+first the client has to prove the domain is really theirs. SPF, DKIM, DMARC. three DNS records that decide if gmail trusts you or throws you in spam. so domain authentication got built in.
+
+then you can't fire a whole campaign at once and hope. every email goes through a queue, on NestJS with AWS SES doing the delivery.
+
+then the part that really matters with an AI at the wheel. some addresses are dead. some people hit "report spam". ignore enough of those and mailbox providers stop trusting your domain, and now even your normal emails land in spam.
+
+so the platform listens. every bounce and every complaint comes back in, and if a campaign starts going bad, it gets paused automatically. before the damage, not after. nobody has to be awake for it.
+
+an AI that can send emails is easy. an AI that knows when to stop is the one you can hand to a paying client.
+
+under 3 weeks. most teams would still be picking a provider.

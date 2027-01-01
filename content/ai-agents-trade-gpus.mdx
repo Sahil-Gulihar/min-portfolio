@@ -1,0 +1,25 @@
+---
+title: "150+ tools so AI agents can trade GPUs"
+publishedAt: "2026-12-31"
+summary: "i built the trading infrastructure at Ornn: order books, matching, settlement, and 150+ MCP tools that let AI agents trade GPU compute. $1M+ a month."
+---
+
+$1M+ a month in GPU compute deals went through tools i built. an AI agent can pick them up and trade.
+
+that was [Ornn](https://ornn.com), an a16z-backed marketplace for GPU compute. i was the AI infrastructure engineer there from july to november 2026.
+
+GPU time is a weird thing to sell. it expires. an hour nobody bought is just gone, you can't put it back on the shelf. so a price list doesn't cut it. you need an actual market.
+
+so i built one. spot order books, bids and offers, and forward reservations for when you want the compute later. under that sit the services that match the orders, work out the price and settle the trade.
+
+then you have to let people in, and everybody wants a different door. enterprise clients ran their trades from a CLI and a Slack bot. agents don't open Slack. they need tools they can call, so i built 150+ of them over MCP.
+
+the easy way is to build the same thing three times, then fix every bug three times for the rest of your life.
+
+i built it once. one capability layer in a monorepo, and the MCP tools, the CLI and the Slack bot all sit on top of it. a trade is a trade, no matter who's asking.
+
+everyone's still arguing about whether AI agents will ever buy things. turns out an agent needs what any trader needs. a price, an order, and a trade that actually settles.
+
+now i'm at [Avenue](https://avenueticket.com) doing it with concert seats. live seat maps, so when someone grabs a seat, everyone else sees it go.
+
+different thing on sale. still can't sell it twice.
