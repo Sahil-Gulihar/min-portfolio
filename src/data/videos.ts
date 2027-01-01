@@ -123,8 +123,8 @@ const DETAILS: Details[] = [
     description:
       "A walkthrough of Serpent's tongue, an experimental AI chat app exploring how Gemini responds when its usual safeguards are bypassed.",
     uploadDate: "2025-07-08T06:36:23Z",
-    duration: 30,
-    width: 1108,
+    duration: 10.13,
+    width: 1150,
     height: 720,
   },
   {
