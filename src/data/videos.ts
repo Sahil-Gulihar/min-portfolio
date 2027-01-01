@@ -29,6 +29,28 @@ type Details = {
  */
 const DETAILS: Details[] = [
   {
+    slug: "moonroom",
+    item: "MoonRoom.tv",
+    title: "MoonRoom.tv demo: watch any video in sync with friends",
+    description:
+      "A tour of the MoonRoom.tv site, home of a Chrome extension that keeps any video or song in sync with friends. It shows the same video on a laptop and a phone at the same second with chat on top, then the three steps to start a room.",
+    uploadDate: "2027-01-01T11:00:00Z",
+    duration: 30.83,
+    width: 1280,
+    height: 720,
+  },
+  {
+    slug: "kernel",
+    item: "Kernel",
+    title: "Kernel demo: boot Linux and Doom in a browser tab",
+    description:
+      "Kernel boots a whole PC inside a browser tab. The demo starts Linux and runs uname and ls in a real shell, then switches the machine off, picks Doom from the list and boots it from a floppy image into the game.",
+    uploadDate: "2027-01-01T11:00:00Z",
+    duration: 38.27,
+    width: 1280,
+    height: 860,
+  },
+  {
     slug: "distribution-studio",
     item: "Distribution Studio",
     title: "Distribution Studio demo: an AI CMO for SEO, AEO and GEO",

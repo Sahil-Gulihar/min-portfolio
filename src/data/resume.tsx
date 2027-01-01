@@ -204,8 +204,8 @@ export const DATA = {
           icon: <Icons.globe className="size-3" />,
         },
       ],
-      image: "/projects/moonroom.jpg",
-      video: "",
+      image: "",
+      video: "https://ik.imagekit.io/40q2r1dkl/moonroom.mp4",
     },
     {
       title: "Kernel",
@@ -221,8 +221,8 @@ export const DATA = {
           icon: <Icons.globe className="size-3" />,
         },
       ],
-      image: "/projects/kernel.jpg",
-      video: "",
+      image: "",
+      video: "https://ik.imagekit.io/40q2r1dkl/kernel.mp4",
     },
             {
       title: "Distribution Studio",
