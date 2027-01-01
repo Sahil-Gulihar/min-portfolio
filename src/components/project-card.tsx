@@ -6,6 +6,7 @@ import {
   CardHeader,
   CardTitle,
 } from "@/components/ui/card";
+import { getWatchPath } from "@/data/videos";
 import { cn } from "@/lib/utils";
 import Image from "next/image";
 import Link from "next/link";
@@ -40,6 +41,8 @@ export function ProjectCard({
   links,
   className,
 }: Props) {
+  const watchPath = getWatchPath(video);
+
   return (
     <Card
       className={
@@ -98,7 +101,7 @@ export function ProjectCard({
         )}
       </CardContent>
       <CardFooter className="px-2 pb-2">
-        {links && links.length > 0 && (
+        {((links && links.length > 0) || watchPath) && (
           <div className="flex flex-row flex-wrap items-start gap-1">
             {links?.map((link, idx) => (
               <Link href={link?.href} key={idx} target="_blank">
@@ -108,6 +111,13 @@ export function ProjectCard({
                 </Badge>
               </Link>
             ))}
+            {watchPath && (
+              <Link href={watchPath}>
+                <Badge variant="outline" className="px-2 py-1 text-[10px]">
+                  Watch demo
+                </Badge>
+              </Link>
+            )}
           </div>
         )}
       </CardFooter>

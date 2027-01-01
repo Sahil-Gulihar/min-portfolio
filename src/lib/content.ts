@@ -1,5 +1,6 @@
 import { getBlogPosts } from "@/data/blog";
 import { DATA } from "@/data/resume";
+import { VIDEOS } from "@/data/videos";
 
 export const SITE_DESCRIPTION =
   "Sahil Gulihar is an AI and infrastructure engineer in Delhi, India. See work experience, projects, apps, open source contributions, and blog posts.";
@@ -106,6 +107,27 @@ export async function getPages(): Promise<Page[]> {
       title: p.metadata.title,
       description: p.metadata.summary,
       body: `# ${p.metadata.title}\n\n*${p.metadata.publishedAt}*\n\n${p.markdown.trim()}`,
+    })),
+    {
+      path: "/videos",
+      title: "Demo videos",
+      description: "Demo videos of projects and apps by Sahil Gulihar.",
+      body: [
+        "# Demo videos",
+        VIDEOS.map((v) => `- [${v.title}](${DATA.url}${v.path})`).join("\n"),
+      ].join("\n\n"),
+    },
+    ...VIDEOS.map((v) => ({
+      path: v.path,
+      title: v.title,
+      description: v.description,
+      body: [
+        `# ${v.title}`,
+        v.description,
+        [{ type: "Watch the video", href: v.src }, ...v.links]
+          .map((l) => `- [${l.type}](${l.href})`)
+          .join("\n"),
+      ].join("\n\n"),
     })),
     {
       path: "/contact",

@@ -35,7 +35,7 @@ export function GET() {
   const body = [
     group(["*"]),
     group(AI_AGENTS),
-    `Sitemap: ${DATA.url}/sitemap.xml`,
+    `Sitemap: ${DATA.url}/sitemap.xml\nSitemap: ${DATA.url}/video-sitemap.xml`,
     `Agentmap: ${DATA.url}/.well-known/ai-catalog.json`,
   ].join("\n\n");
   return new Response(`${body}\n`, {

@@ -6,6 +6,7 @@ import {
   CardHeader,
   CardTitle,
 } from "@/components/ui/card"
+import { getWatchPath } from "@/data/videos"
 import { cn } from "@/lib/utils"
 import Image from "next/image"
 import Link from "next/link"
@@ -42,6 +43,8 @@ export function AppCard({
   links,
   className,
 }: Props) {
+  const watchPath = getWatchPath(video)
+
   return (
     <Card className="flex flex-col overflow-hidden border hover:shadow-lg transition-all duration-300 ease-out h-full">
       <Link href={href || "#"} className={cn("block cursor-pointer", className)}>
@@ -104,9 +107,9 @@ export function AppCard({
         )}
       </CardContent>
       <CardFooter className="px-2 pb-2">
-        {links && links.length > 0 && (
+        {((links && links.length > 0) || watchPath) && (
           <div className="flex flex-row flex-wrap items-start gap-1">
-            {links.map((link, idx) => (
+            {links?.map((link, idx) => (
               <Link href={link.href} key={idx} target="_blank">
                 <Badge className="flex gap-2 px-2 py-1 text-[10px]">
                   {link.icon}
@@ -114,6 +117,13 @@ export function AppCard({
                 </Badge>
               </Link>
             ))}
+            {watchPath && (
+              <Link href={watchPath}>
+                <Badge variant="outline" className="px-2 py-1 text-[10px]">
+                  Watch demo
+                </Badge>
+              </Link>
+            )}
           </div>
         )}
       </CardFooter>

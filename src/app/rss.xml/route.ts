@@ -1,14 +1,8 @@
 import { getBlogPosts } from "@/data/blog";
 import { DATA } from "@/data/resume";
+import { escapeXml as escape } from "@/lib/xml";
 
 export const dynamic = "force-static";
-
-const escape = (s: string) =>
-  s
-    .replace(/&/g, "&amp;")
-    .replace(/</g, "&lt;")
-    .replace(/>/g, "&gt;")
-    .replace(/"/g, "&quot;");
 
 export async function GET() {
   const items = (await getBlogPosts()).map((post) => {

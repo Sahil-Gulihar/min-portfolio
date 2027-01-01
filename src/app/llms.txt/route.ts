@@ -8,6 +8,7 @@ export async function GET() {
   const link = (p: (typeof pages)[number]) =>
     `- [${p.title}](${DATA.url}${p.path === "/" ? "/index" : p.path}.md): ${p.description}`;
   const isPost = (p: (typeof pages)[number]) => p.path.startsWith("/blog/");
+  const isVideo = (p: (typeof pages)[number]) => p.path.startsWith("/videos/");
 
   const body = `# ${DATA.name}
 
@@ -17,11 +18,15 @@ Every page is also available as Markdown: add \`.md\` to its URL or send \`Accep
 
 ## Pages
 
-${pages.filter((p) => !isPost(p)).map(link).join("\n")}
+${pages.filter((p) => !isPost(p) && !isVideo(p)).map(link).join("\n")}
 
 ## Blog posts
 
 ${pages.filter(isPost).map(link).join("\n")}
+
+## Demo videos
+
+${pages.filter(isVideo).map(link).join("\n")}
 
 ## Tools
 
