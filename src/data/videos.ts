@@ -117,6 +117,17 @@ const DETAILS: Details[] = [
     height: 720,
   },
   {
+    slug: "serpents-tongue",
+    item: "Serpent's tongue",
+    title: "Serpent's tongue demo: an experimental Gemini chat app",
+    description:
+      "A walkthrough of Serpent's tongue, an experimental AI chat app exploring how Gemini responds when its usual safeguards are bypassed.",
+    uploadDate: "2025-07-08T06:36:23Z",
+    duration: 30,
+    width: 1108,
+    height: 720,
+  },
+  {
     slug: "terminal-graph",
     item: "Terminal Graph",
     title: "Show your GitHub contribution graph in the terminal",
